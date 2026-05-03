@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) navigator.serviceWorker.register('/Tugas-UTS-RPL/dev-sw.js?dev-sw', { scope: '/Tugas-UTS-RPL/', type: 'classic' })
